@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="1.263" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-10T20:15:13" tests="0" file="e2e/cy01_bidi_link.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="CY-01 - WebDriver BiDi navigation" timestamp="2026-12-10T20:15:13" tests="1" time="1.262" failures="0">
+    <testcase name="CY-01 - WebDriver BiDi navigation navigates from the homepage to the WebDriver BiDi page" time="1.257" classname="navigates from the homepage to the WebDriver BiDi page">
+    </testcase>
+  </testsuite>
+</testsuites>

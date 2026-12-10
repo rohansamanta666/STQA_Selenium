@@ -1,0 +1,63 @@
+Build my college QA automation project in the current folder.
+
+Project 68 — Selenium WebDriver BiDi / Selenium Examples
+Target website — https://www.selenium.dev/documentation/
+
+Use the Selenium documentation and its official practice pages as the application under test. Build the test framework, reporting, and Jenkins pipeline. Keep the code simple enough for me to explain in a college viva. I use a MacBook with macOS and zsh.
+
+Inspect the current folder first and preserve any existing work. Then implement the deliverables below and run the checks that the environment supports.
+
+## 1. Selenium Page Object Model framework
+
+Use Java, Maven, Selenium 4, TestNG, and Chrome. Support visible Chrome for the viva and headless Chrome for Jenkins. Keep element locators and page actions in page objects, and put assertions in test classes. Use explicit waits where needed and give each test an independent browser session.
+
+Implement exactly six Selenium scenarios.
+
+- SEL-01 — Start on the documentation homepage, navigate to WebDriver → Getting Started, and verify the destination heading and URL.
+- SEL-02 — Open https://www.selenium.dev/selenium/web/web-form.html, enter sample text, submit, and verify that “Received!” appears.
+- SEL-03 — On the same web form, select a dropdown option and check the initially unchecked checkbox. Verify both states.
+- SEL-04 — Open https://www.selenium.dev/selenium/web/dynamic.html, click “Reveal a new input,” wait for the field to become visible, type into it, and verify its value.
+- SEL-05 — Open https://www.selenium.dev/documentation/webdriver/interactions/alerts/, trigger the example alert, verify its documented text, and accept it.
+- SEL-06 — Open https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html with a BiDi-enabled browser session. Subscribe to browser console events before clicking the console-log button. Verify that the actual WebDriver BiDi event contains “Hello, world!” Use Selenium’s BiDi API and a bounded wait for the event.
+
+Check the actual page content and locators as you implement the tests. If an official example has moved, use its current official URL and document the change.
+
+## 2. One Cypress scenario
+
+Create a separate Cypress module in JavaScript with one scenario, CY-01. Start on the Selenium documentation homepage, click the BiDi link under WebDriver, and verify the WebDriver BiDi heading and destination URL. Provide a command to run it headlessly and configure JUnit-style XML output for Jenkins.
+
+## 3. Three JMeter load tests
+
+Create three runnable .jmx files. Provide a repeatable setup for serving a local copy of the relevant public pages. Configure the plans to send load only to that local server.
+
+- JM-01 — Five simulated users request the documentation homepage.
+- JM-02 — Ten simulated users request the documentation homepage, WebDriver page, and Getting Started page in sequence.
+- JM-03 — Twenty simulated users request a mix of documentation and example pages, including the BiDi guide and web form.
+
+Give each plan a short, documented ramp-up and a finite run. Assert HTTP 200 and verify page-specific text. Provide CLI commands that generate a separate .jtl file and HTML dashboard for each plan. Report the actual p95 response time, throughput, and error rate from the local runs. Make the run fail if a JMeter assertion fails.
+
+## 4. ExtentReports
+
+Integrate ExtentReports Spark with TestNG and generate ExtentReport.html after each Selenium run. Include the scenario IDs, pass/fail status, and failure details. Generate the report even if a test fails.
+
+## 5. Screenshots and logging
+
+Capture a screenshot on Selenium test failure before closing the browser. Save it as a file and attach it to the Extent report so the screenshot still opens when the report and its files are downloaded together. Log test steps and errors to automation.log. Save one successful form-submission screenshot for the viva.
+
+## 6. Defect report
+
+Create docs/Defect_Report.xlsx with columns for defect ID, related test ID, summary, reproduction steps, expected result, actual result, severity, status, and evidence. Record only reproducible defects. If none are found, state that clearly. Label any deliberate screenshot demonstration as a demo.
+
+## 7. Traceability matrix
+
+Create docs/Traceability_Matrix.xlsx. Include all ten scenario IDs and map each to its requirement, tool, expected result, actual run status, and evidence path. Include coverage entries for reporting, screenshots, logging, and Jenkins. Use “Not run” for anything you could not execute.
+
+## 8. Jenkins pipeline
+
+Create a declarative Jenkinsfile at the repository root. Check out the repo, run Selenium and Cypress headlessly, start the local server for JMeter, run all three load plans, and stop the server afterward. Publish the Selenium and Cypress XML results and archive the Extent report, screenshots, logs, and JMeter results even when a test fails. Preserve the failure status of failed checks.
+
+## README and verification
+
+Write a beginner-friendly README with the macOS prerequisites, exact setup and run commands, where to find each report, how to configure the Jenkins job, and a short viva walkthrough. Explain POM with the form-submission example and BiDi with the browser console-event test.
+
+Run the Selenium, Cypress, and JMeter suites after building them. Fix issues you can reproduce. Run the Jenkins pipeline if an instance is available. At the end, tell me which checks actually ran, their results, where the submission files are, and any specific step that remains unverified.

@@ -1,0 +1,6 @@
+# Build/dependency output - regenerate with the commands in README.md
+target/
+cypress/node_modules/
+# Local JMeter mirror snapshot - regenerate with jmeter/local-server/fetch-pages.sh
+jmeter/local-server/site/
+.DS_Store

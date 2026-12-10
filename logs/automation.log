@@ -1,0 +1,32 @@
+2026-12-11 01:44:43.831 [main] INFO  automation - ===== Starting test: navigateToGettingStarted =====
+2026-12-11 01:44:51.004 [main] INFO  automation - Opened documentation homepage: https://www.selenium.dev/documentation/
+2026-12-11 01:44:51.176 [main] INFO  automation - Clicked WebDriver section to expand its sidebar sub-menu
+2026-12-11 01:44:51.596 [main] INFO  automation - Clicked 'Getting Started' under WebDriver
+2026-12-11 01:44:51.715 [main] INFO  automation - ===== Finished test: navigateToGettingStarted with status PASS =====
+2026-12-11 01:44:51.717 [main] INFO  automation - ===== Starting test: submitWebFormShowsReceived =====
+2026-12-11 01:44:52.820 [main] INFO  automation - Opened web form page: https://www.selenium.dev/selenium/web/web-form.html
+2026-12-11 01:44:52.934 [main] INFO  automation - Entered text 'STQA sample text' into the text input
+2026-12-11 01:44:52.967 [main] INFO  automation - Submitted the web form
+2026-12-11 01:44:53.640 [main] INFO  automation - ===== Finished test: submitWebFormShowsReceived with status PASS =====
+2026-12-11 01:44:53.641 [main] INFO  automation - ===== Starting test: dropdownAndCheckboxStatesAreVerified =====
+2026-12-11 01:44:54.466 [main] INFO  automation - Opened web form page: https://www.selenium.dev/selenium/web/web-form.html
+2026-12-11 01:44:54.539 [main] INFO  automation - Selected dropdown option 'Two'
+2026-12-11 01:44:54.572 [main] INFO  automation - Checked the initially unchecked checkbox (my-check-2)
+2026-12-11 01:44:54.685 [main] INFO  automation - ===== Finished test: dropdownAndCheckboxStatesAreVerified with status PASS =====
+2026-12-11 01:44:54.685 [main] INFO  automation - ===== Starting test: revealedFieldAcceptsInput =====
+2026-12-11 01:44:55.539 [main] INFO  automation - Opened dynamic page: https://www.selenium.dev/selenium/web/dynamic.html
+2026-12-11 01:44:55.584 [main] INFO  automation - Clicked 'Reveal a new input'
+2026-12-11 01:44:56.717 [main] INFO  automation - Typed 'now visible' into the revealed field
+2026-12-11 01:44:56.809 [main] INFO  automation - ===== Finished test: revealedFieldAcceptsInput with status PASS =====
+2026-12-11 01:44:56.810 [main] INFO  automation - ===== Starting test: exampleAlertTextIsVerifiedAndAccepted =====
+2026-12-11 01:44:58.548 [main] INFO  automation - Opened alerts documentation page: https://www.selenium.dev/documentation/webdriver/interactions/alerts/
+2026-12-11 01:44:58.638 [main] INFO  automation - Clicked the 'See an example alert' link
+2026-12-11 01:44:58.646 [main] INFO  automation - Accepted the alert
+2026-12-11 01:44:58.735 [main] INFO  automation - ===== Finished test: exampleAlertTextIsVerifiedAndAccepted with status PASS =====
+2026-12-11 01:44:58.736 [main] INFO  automation - ===== Starting test: bidiConsoleLogEventContainsHelloWorld =====
+2026-12-11 01:45:00.024 [main] INFO  automation - Opened BiDi console-log demo page: https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html
+2026-12-11 01:45:00.036 [main] INFO  automation - Subscribed to BiDi log.entryAdded console events
+2026-12-11 01:45:00.072 [main] INFO  automation - Clicked the console-log button
+2026-12-11 01:45:00.082 [main] INFO  automation - Received BiDi console log entry: Hello, world!
+2026-12-11 01:45:00.170 [main] INFO  automation - ===== Finished test: bidiConsoleLogEventContainsHelloWorld with status PASS =====
+2026-12-11 01:45:00.315 [main] INFO  automation - ExtentReport written to reports/ExtentReport.html

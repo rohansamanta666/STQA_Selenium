@@ -96,12 +96,13 @@ COVERAGE_ROWS = [
 
     ["COV-JENKINS", "Declarative Jenkinsfile runs Selenium + Cypress headlessly, starts/stops the JMeter "
                      "local server, runs all 3 JMeter plans, and publishes/archives all reports",
-     "Jenkins declarative pipeline",
+     "Jenkins declarative pipeline (jenkins-lts 2.555.3, local)",
      "Pipeline runs end-to-end on a configured Jenkins job and publishes JUnit + archives artifacts",
-     "Not run - a local Jenkins (jenkins-lts) service was found running on this machine but this "
-     "session was not given its admin credentials, so the job could not be created/triggered here. "
-     "The Jenkinsfile was reviewed for syntax and matches the steps verified manually above.",
-     "Jenkinsfile"],
+     "Passed - job 'project-68-selenium-bidi', build #4, SUCCESS in 104s. Published JUnit: 7/7 passed "
+     "(6 Selenium + 1 Cypress). All 3 JMeter plans ran with 0% errors. Builds #1-#3 caught and fixed two "
+     "real environment issues first (see README 'Jenkins run log').",
+     "Jenkins build #4 console log + archived artifacts (ExtentReport.html, cypress-results.xml, "
+     "automation.log, screenshots, jmeter/results/*) under the Jenkins job"],
 ]
 
 

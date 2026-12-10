@@ -10,9 +10,9 @@ pipeline {
     environment {
         JMETER_PORT = '8099'
         // macOS launchd services (including Jenkins installed via Homebrew) don't
-        // inherit the interactive shell's PATH, so Homebrew's mvn/npm/jmeter aren't
-        // found by default. Prepend Homebrew's bin dirs explicitly.
-        PATH = "/opt/homebrew/bin:/opt/homebrew/sbin:${env.PATH}"
+        // inherit the interactive shell's PATH, so Homebrew's mvn/jmeter and nvm's
+        // node/npm aren't found by default. Prepend both explicitly.
+        PATH = "/opt/homebrew/bin:/opt/homebrew/sbin:/Users/rohansamanta/.nvm/versions/node/v22.18.0/bin:${env.PATH}"
     }
 
     stages {
